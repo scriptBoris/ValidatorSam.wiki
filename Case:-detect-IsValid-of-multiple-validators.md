@@ -1,4 +1,5 @@
 ## ViewModel
+```C#
 public class YourViewModel
 {
     public Validator<string> UserName => Validator<string>.Build()
@@ -39,3 +40,4 @@ public class YourViewModel
         .Include(PasswordConfirm)
         .Include(IsLicenseAgreement);
 }
+```
